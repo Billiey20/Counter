@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Counter</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; }
+    .btn { padding: 8px 12px; margin: 0 6px; border-radius: 6px; cursor: pointer; }
+    #count { font-size: 1.4rem; font-weight: 700; margin: 0 10px; display: inline-block; min-width: 40px; text-align:center; }
+  </style>
+</head>
+<body>
+  <h1 id="title">Counter</h1>
+  <p id="desc">Click the buttons to change the counter.</p>
+
+  <div>
+    
+    <button id="decrease" class="btn">−</button>
+    <span id="count">0</span>
+    <button id="increase" class="btn">+</button>
+    <button id="reset" class="btn">Reset</button>
+    
+  </div>
+
+  <!-- Link to the JS file (placed at the end so DOM exists when script runs) -->
+  <script src="script.js"></script>
+</body>
+</html>
